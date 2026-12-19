@@ -575,11 +575,11 @@ const config = {
             label: 'Help ↗',
             position: 'right',
           },
-          // {
-          //   type: 'custom-navbarWallet',
-          //   position: 'right',
-          //   includeUrl: REF_ALLOW_LOGIN_PATH,
-          // },
+          {
+            type: 'custom-navbarWallet',
+            position: 'right',
+            includeUrl: REF_ALLOW_LOGIN_PATH,
+          },
           /* Language drop down
           {
             type: "localeDropdown",
